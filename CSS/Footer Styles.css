@@ -1,0 +1,26 @@
+/* Footer */
+footer {
+  background: #b80707;
+  padding: 12px 0;
+  width: 100%;
+}
+
+footer li{
+  transition: 0.4s;
+}
+footer li:hover{
+  transform: scale(1.2);
+}
+
+footer a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+}
+
+@media (min-height:554px) {
+    footer{
+        position: sticky;
+        top: 100%;
+    }
+}

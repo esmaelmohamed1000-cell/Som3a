@@ -1,0 +1,44 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+}
+
+body{
+  background:linear-gradient( rgba(0, 0, 0, 0.8)) , url("../Images/Main Page/Background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #000;
+}
+
+/* Main buttons */
+.sections {
+  margin-bottom: 25px;
+}
+
+.meal-btn {
+  width: 100%;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 10px 10px 20px rgba(224, 8, 8, 0.8);
+  padding: 10px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.meal-btn:hover {
+  transform: scale(1.1);
+}
+
+.meal-btn img,
+.meal-btn video {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+}

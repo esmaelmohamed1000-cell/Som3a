@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEZZO</title>
+    <link rel="icon" href="Images/Wezzo Logo.png"> 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="CSS/styles.css" />
+    <link rel="stylesheet" href="CSS/Menus Styles.css">
+    <link rel="stylesheet" href="CSS/Navbar Styles.css">
+    <link rel="stylesheet" href="CSS/Footer Styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-md d-flex align-items-center justify-content-center">
+      <div class="container-fluid d-flex">
+        <a class="logo" href="index.html">
+          <img src="Images/Wezzo Logo.png" class="logo-img" alt="Logo">
+          <span>WEZZO</span>
+        </a>
+        <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          ☰
+        </button>
+        
+        <div class="collapse navbar-collapse " id="navbarSupportedContent">
+          <div class="d-flex gap-3 ms-auto justify-content-between align-items-center">
+            
+            <form role="search">
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+            </form>
+
+            <div class="d-flex gap-3 align-items-center">
+              <a href="Orders.html" class="cart">
+                <svg xmlns="http://www.w3.org/2000/svg" width="35" height="30" fill="currentColor" class="bi bi-cart" viewBox="0 0 16 16">
+                  <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+                </svg>
+                <span id="cartCount">0</span>
+              </a>
+
+              <div class="btn-group dropdown">
+                <button type="button" class="btn text-white" data-bs-toggle="dropdown" aria-expanded="false">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-sliders2" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M10.5 1a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V4H1.5a.5.5 0 0 1 0-1H10V1.5a.5.5 0 0 1 .5-.5M12 3.5a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5m-6.5 2A.5.5 0 0 1 6 6v1.5h8.5a.5.5 0 0 1 0 1H6V10a.5.5 0 0 1-1 0V6a.5.5 0 0 1 .5-.5M1 8a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2A.5.5 0 0 1 1 8m9.5 2a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V13H1.5a.5.5 0 0 1 0-1H10v-1.5a.5.5 0 0 1 .5-.5m1.5 2.5a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5"/>
+                  </svg>
+                </button>
+                <div class="dropdown-menu dropdown-menu-end">
+                  <ul class="d-flex flex-column p-0 m-0 align-items-center justify-content-center">
+                    <a href="#">Settings</a>
+                    <a href="#">Language</a>
+                    <a href="#">Logout</a>
+                  </ul>
+                </div>
+                
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- المنتجات -->
+    <div class="container my-5">
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card">
+            <img src="Images/lunch/Bacon & Melted cheese fries .jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h2 class="card-title">Bacon & Melted cheese fries</h2>
+              <h4>200 LE</h4>
+              <button onclick="addToCart()">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card">
+            <img src="Images/lunch/BMG Chicken.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h2 class="card-title">BMG Chicken </h2>
+              <h4>195 LE</h4>
+              <button onclick="addToCart()">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card">
+            <img src="Images/lunch/California salad.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h2 class="card-title">California salad</h2>
+              <h4>190 LE</h4>
+              <button onclick="addToCart()">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card">
+            <img src="Images/lunch/chicken burger.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h2 class="card-title">Chickan Sandwish</h2>
+              <h4>250 LE</h4>
+              <button onclick="addToCart()">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card">
+            <img src="Images/lunch/Chicken Caesar salad .jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h2 class="card-title">Chicken Caesar salad </h2>
+              <h4>200 LE</h4>
+              <button onclick="addToCart()">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card">
+            <img src="Images/lunch/Creamy Shrimp Pasta.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h2 class="card-title">Creamy Shrimp Pasta</h2>
+              <h4>190 LE</h4>
+              <button onclick="addToCart()">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card">
+            <img src="Images/lunch/florentina chicken.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h2 class="card-title">Florentina Chickan</h2>
+              <h4>150 LE</h4>
+              <button onclick="addToCart()">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card">
+            <img src="Images/lunch/MARGARITA.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h2 class="card-title">Margreta Pizza</h2>
+              <h4>270 LE</h4>
+              <button onclick="addToCart()">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card">
+            <img src="Images/lunch/Mashroom burgar.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h2 class="card-title">Burger Sandwish</h2>
+              <h4>200 LE</h4>
+              <button onclick="addToCart()">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="card">
+            <img src="Images/lunch/Pepproni pizza.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h2 class="card-title">Papproni Pizza</h2>
+              <h4>250 LE</h4>
+              <button onclick="addToCart()">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container d-flex justify-content-between flex-wrap gap-3">
+        <div>
+          <h4>Wezzo</h4>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="breakfast.html">Breakfast</a></li>
+            <li><a href="lunch.html">Lunch</a></li>
+            <li><a href="Drinks.html">Drinks</a></li>
+            <li><a href="desserts.html">Dessert</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <p>0122990098653</p>
+          <p>0129907654321</p>
+        </div>
+        <div>
+          <h4>Locations</h4>
+          <p> شارع السلام الهانوفيل العجمي</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="Javascript/Script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+</body>
+</html>

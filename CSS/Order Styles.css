@@ -1,0 +1,95 @@
+.customerData {
+    margin-block: 50px;
+}
+
+.customerData h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+    font-size: 48px;
+}
+.customerData h1 span {
+    color: #ffc108;
+}
+
+.customerData .deliveryImg img {
+    border-radius: 50px;
+    width: 100%;
+    height: 100%;
+}
+
+.customerData form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+    font-size: 20px;
+}
+
+.customerData form .formGroups .group {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.customerData form .formGroups .group .inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.customerData form .formGroups .group .inputGroup input {
+    color: black;
+}
+
+.customerData form .submitBtn button {
+    font-size: 24px;
+    padding-inline: 28px;
+}
+
+@media (max-width:991px) {
+    .customerData .deliveryImg {
+        margin-bottom: 16px;
+    }
+
+    .customerData form .formGroups .group {
+        margin-bottom: 16px;
+    }
+
+    .customerData form .submitBtn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+
+.customerData .total{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    justify-self: center;
+    text-align: center;
+    background-color: #ffc108;
+    padding: 20px;
+    width: fit-content;
+    border-radius: 20px;
+}
+
+.customerData .total p{
+    font-size: 28px;
+    font-weight: bold;
+    color: #000;
+}
+.customerData .total p span{
+    color: #000;
+}
+
+.button-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
